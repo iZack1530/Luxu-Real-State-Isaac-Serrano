@@ -28,7 +28,7 @@ This document outlines the requirements for implementing user authentication and
 
 ### 2.3. User Profile
 *   A dedicated profile page accessible only to logged-in users.
-*   Initially, the profile page will display the user's Full Name and Email Address.
+*   The profile will display the user's **Full Name**, **Email Address**, **Role** (e.g., "Senior Agent"), and **Profile Picture**.
 
 ### 2.4. Logout
 *   A mechanism (e.g., a button in the navigation) for users to log out.
